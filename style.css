@@ -1,0 +1,170 @@
+/* ===== Global ===== */
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    background: #fbfafd; 
+    margin: 0; 
+    text-align: center;
+}
+
+/* ===== Header ===== */
+.college-header {
+    background: #1a0461;
+    color: white;
+    padding: 30px 40px;
+    margin-bottom: 30px;
+    border-bottom: 5px solid #ffd700;
+
+    position: relative;
+    text-align: center;
+}
+
+/* Logo - Always Left */
+.college-logo {
+    width: 120px;
+    height: 80px;
+    object-fit: contain;
+    background: #1a0461;
+    padding: 5px;
+    border-radius: 0;
+
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Header text */
+.college-header h1 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.college-header p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Nav button */
+.nav-btn {
+    background: #ffd700;
+    color: #1a0461;
+    width: auto;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.nav-btn:hover { background: #e6c200; }
+
+/* ===== Input Section ===== */
+.input-section {
+    background: #1a0461;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 400px;
+    margin: 0 auto 30px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.input-section h2 { color: #ffd700; margin-top: 0; font-size: 22px; }
+
+input {
+    width: 85%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 2px solid #ffd700;
+    border-radius: 8px;
+    background-color: #f0f8ff;
+    color: #1a0461;
+    font-weight: bold;
+    outline: none;
+}
+
+input::placeholder { color: #888; font-weight: normal; }
+
+button {
+    padding: 12px 25px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover { background: #0056b3; }
+
+/* ===== Profile Cards ===== */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.profile-card {
+    background: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    border-top: 8px solid #1a0461;
+    text-align: center;
+}
+
+.delete-btn {
+    background: #ff4d4d;
+    color: white;
+    width: 100%;
+    margin-top: 15px;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 70px;
+    height: 70px;
+    background: #f0f0f0;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .college-header h1 { font-size: 20px; }
+    .college-header p { font-size: 12px; }
+    .profile-card { width: 90%; }
+    input { width: 90%; }
+    button { width: 90%; }
+
+    /* Keep logo always left */
+    .college-logo { width: 90px; height: 60px; left: 15px; }
+    .nav-btn { right: 15px; padding: 10px 20px; }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .profile-card { width: 45%; }
+    .input-section { max-width: 500px; }
+    .college-logo { width: 100px; height: 70px; left: 20px; }
+}
+
+@media (min-width: 1025px) {
+    .profile-card { width: 260px; }
+    .input-section { max-width: 400px; }
+}
